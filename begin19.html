@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       body{
+        background-image:linear-gradient(to right,pink,blue);
+       }
+       #main{
+        background: #000;
+        color:white;
+        width:300px;
+        border-radius: 15px;
+        margin: auto;
+        padding:20px;
+        margin-top:35px;
+
+       }
+       input{
+        outline: none;
+        outline-color: aqua;
+        font-family: cursive;
+       }
+       #main:hover{
+        box-shadow:0 0 25px yellow;
+       }
+       h1{
+        text-align: center;
+        color: white;
+        font-size: large;
+        font-family: cursive;
+       }
+
+    </style>
+</head>
+<body>
+   
+    <div id="main">
+         <h1>registration Form</h1>
+         <hr>
+    <form action="save" id="frm1" method="get" autocomplete="on">
+        <label for="fn">Full Name *</label><br>
+        <input type="text" id="fn" name="fn">
+        <br>
+        <br>
+        <label for="em">EmailId*</label><br>
+        <input type="text" id="em" name="em">
+        <br>
+        <br>
+        <label for="cn">Conatact Number*</label><br>
+        <input type="number" id="cn" name="cn">
+        <br>
+        <br>
+        <label for="dt">Select Date</label><br>
+        <input type="date" id="dt">
+         <br>
+        <br>
+        <label for="r">Gender:</label>
+        <br>
+       <input type="radio" id="r1" name="t1">
+        <label for="t1">Male</label>
+          <input type="radio" id="r2" name="t1">
+        <label for="r2">FeMale</label>
+           <input type="radio" id="r3" name="t1"> 
+        <label for="r1">Others</label>
+
+        <br> <br>
+        
+        <label>Which Course?</label>
+        <br>
+        <select>
+            <option value="Python">Python</option>
+            <option value="Html">Html</option>
+            <option value="Angular">Angular</option>
+            <option value="Django">Django</option>
+        </select>
+        <br>
+         <br>
+    
+        <label>Mode Of Training</label>
+        <br>
+        <select>
+            <option value="ClassRoom Training">ClassRoomTraining</option>
+            <option value="Online Training">Online Training</option>
+            <option value="Offiline Traing">Offiline Taring</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox">
+        <label>I Accepted All Terms And Condition</label>
+        <br><br>
+        <p align="center" > 
+            <button value="submit">RegisterNow</button>
+            <button type="reset" value="Clear All">Clear All</button>
+        </p>
+    </form>
+    </div>
+
+</body>
+</html>
